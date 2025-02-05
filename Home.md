@@ -2,5 +2,4 @@
 
 En este diagrama podemos obvservar las tres tablas que tenemos en nuestra BBDD, Usuarios, Peticiones E Imagenes. Todas realacionadas entre si como pertoca.
 
-
-![diagramaImagIAdb](https://github.com/user-attachments/assets/a28a4683-9555-402e-b565-62fe9f983996)
+![diagramaImagIAdb](https://github.com/user-attachments/assets/d78a17ea-2400-42f8-bdfe-b1c1155ef4b3)
